@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/d1ya-m/DSA/tree/master/0020-valid-parentheses) |
 | [0071-simplify-path](https://github.com/d1ya-m/DSA/tree/master/0071-simplify-path) |
+| [0143-reorder-list](https://github.com/d1ya-m/DSA/tree/master/0143-reorder-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/d1ya-m/DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0394-decode-string](https://github.com/d1ya-m/DSA/tree/master/0394-decode-string) |
 | [0682-baseball-game](https://github.com/d1ya-m/DSA/tree/master/0682-baseball-game) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/d1ya-m/DSA/tree/master/0021-merge-two-sorted-lists) |
+| [0143-reorder-list](https://github.com/d1ya-m/DSA/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/d1ya-m/DSA/tree/master/0206-reverse-linked-list) |
 | [0394-decode-string](https://github.com/d1ya-m/DSA/tree/master/0394-decode-string) |
 ## Sorting
@@ -119,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/d1ya-m/DSA/tree/master/0021-merge-two-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/d1ya-m/DSA/tree/master/0141-linked-list-cycle) |
+| [0143-reorder-list](https://github.com/d1ya-m/DSA/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/d1ya-m/DSA/tree/master/0206-reverse-linked-list) |
 ## Hash Table
 |  |
@@ -128,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/d1ya-m/DSA/tree/master/0141-linked-list-cycle) |
+| [0143-reorder-list](https://github.com/d1ya-m/DSA/tree/master/0143-reorder-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
