@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/d1ya-m/DSA/tree/master/0146-lru-cache) |
 | [0622-design-circular-queue](https://github.com/d1ya-m/DSA/tree/master/0622-design-circular-queue) |
 | [0901-online-stock-span](https://github.com/d1ya-m/DSA/tree/master/0901-online-stock-span) |
 ## Data Stream
@@ -131,12 +132,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0092-reverse-linked-list-ii](https://github.com/d1ya-m/DSA/tree/master/0092-reverse-linked-list-ii) |
 | [0141-linked-list-cycle](https://github.com/d1ya-m/DSA/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/d1ya-m/DSA/tree/master/0143-reorder-list) |
+| [0146-lru-cache](https://github.com/d1ya-m/DSA/tree/master/0146-lru-cache) |
 | [0206-reverse-linked-list](https://github.com/d1ya-m/DSA/tree/master/0206-reverse-linked-list) |
 | [0622-design-circular-queue](https://github.com/d1ya-m/DSA/tree/master/0622-design-circular-queue) |
 ## Hash Table
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/d1ya-m/DSA/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/d1ya-m/DSA/tree/master/0146-lru-cache) |
 ## Two Pointers
 |  |
 | ------- |
@@ -161,4 +164,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0622-design-circular-queue](https://github.com/d1ya-m/DSA/tree/master/0622-design-circular-queue) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/d1ya-m/DSA/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
