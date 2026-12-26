@@ -1,12 +1,14 @@
+import heapq
+
 class Solution:
     def findKthLargest(self, nums: list[int], k: int) -> int:
 
-        self.heap=nums.copy()
-        heapq.heapify(self.heap)
+        heap = []
 
-        while len(self.heap)>k:
-            heapq.heappop(self.heap)
-        
-        return self.heap[0]
+        for x in nums:
+            heapq.heappush(heap, x)
 
-        
+            if len(heap) > k:
+                heapq.heappop(heap)
+
+        return heap[0]
